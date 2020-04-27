@@ -10,7 +10,7 @@
 #### A(n) ______ in a VPC contains a set of rules that are used to determine where network traffic is directed.
 - network access control list
 - security group
-**- route table**
+- **route table**
 - internet gateway
 
 #### Within a VPC public subnet, what function does public IP address provide?
