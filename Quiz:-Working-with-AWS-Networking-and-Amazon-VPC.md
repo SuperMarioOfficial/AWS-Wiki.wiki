@@ -20,16 +20,10 @@
 - **To allow communication with external resources via the Internet**
 
 #### Which CIDR block netmask can you assign to an Amazon VPC to provide the largest number of assignable IP addresses?
-- **/16**
 - /28
-- /32
-- /8
 
 #### Which CIDR block netmask can you assign to an Amazon VPC to provide the smallest number of assignable IP addresses?
 - /16
-- **/28**
-- /32
-- /8
 
 #### Which step in configuring a bastion host is incorrect?
 - Harden the EC2 instance
@@ -79,3 +73,18 @@
 
 #### When specifying a CIDR block address for your VPC, what is the range of netmasks allowed?
 - From a /16 netmask to a /28 netmask
+
+#### Which choice is a VPN component that serves as an AWS-managed VPC endpoint within the VPN connection?
+- internet gateway
+
+#### Which statement regarding security groups is incorrect?
+- They support allow and deny rules for inbound and outbound traffic.
+
+#### You want to configure a VPN connection for an Amazon VPC. Which of the following steps is required?
+- Configure a customer gateway within your on-premise network.
+
+#### You have a VPC with a private subnet and a public subnet. How can instances in private subnet access the Internet?
+- By using a network address translation (NAT) gateway
+
+#### Within AWS, what is an accurate description of a Virtual Private Cloud (VPC)?
+- An AWS user's separate network segment within the AWS cloud
