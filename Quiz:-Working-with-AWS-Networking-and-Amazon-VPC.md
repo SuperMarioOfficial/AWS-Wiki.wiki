@@ -35,7 +35,7 @@
 - Harden the EC2 instance
 - Allow inbound SSH from a specific IP address in the bastion host security group
 - Create a bastion host instance in a public subnet
-- Allow inbound SSH on port 80 in the bastion host security group
+- **Allow inbound SSH on port 80 in the bastion host security group**
 
 #### If you want an additional layer of security within your VPC to allow or deny traffic at the subnet level, configure rules for your ______ .
 - network access control list (NACL)
